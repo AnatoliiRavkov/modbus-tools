@@ -29,8 +29,9 @@ Get `modbus-tools-<version>-win7-x86.exe` from **[Releases](https://github.com/A
 ## What it does
 
 - Modbus TCP, Modbus TCP Security (TLS), Modbus UDP, RTU and ASCII over a COM port, RTU and ASCII over TCP and UDP
-- Several polls at once; 16/32/64-bit integers, float, double and strings with byte and word swap, scaling
-- Write functions 05, 06, 15 and 16; traffic log, live chart, address and unit ID scan, test center
+- Several polls at once; 16/32/64-bit integers, float, double and strings with byte and word swap, two-point scaling with units, a register analyzer
+- Write functions 05, 06, 15 and 16, single bits of a holding register; traffic log, live chart, communication statistics, address and unit ID scan, test center
+- Register snapshots in JSON: compare with the device and restore a selected range with a read-back check
 - CSV and Excel logging, workspaces, printing; English and Russian interface
 
 ## Feedback
