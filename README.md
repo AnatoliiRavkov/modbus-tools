@@ -46,6 +46,7 @@ Found a bug or missing a feature? Open an **[issue](https://github.com/AnatoliiR
 | **[Modbus Tools](https://github.com/AnatoliiRavkov/modbus-tools)** (this one) | Modbus master: poll and write devices over TCP, RTU and ASCII |
 | **[Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator)** | Modbus slave simulator: test a SCADA or a master without hardware |
 | **[Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge)** | OPC UA server for Modbus, Siemens S7, Omron, Mitsubishi, IEC 104, M-Bus and DLMS devices |
+| **[Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client)** | OPC UA client: browse, monitor, chart and write tags of any OPC UA server |
 
 All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
@@ -57,4 +58,4 @@ All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
 - **Скачать:** [последняя версия](https://github.com/AnatoliiRavkov/modbus-tools/releases/latest), страница на сайте — [scadora.app/ru/tools/modbus-tools/](https://scadora.app/ru/tools/modbus-tools/).
 - **Ошибки и пожелания:** [Issues](https://github.com/AnatoliiRavkov/modbus-tools/issues), можно на русском.
-- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge).
+- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge), [Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client).
