@@ -30,9 +30,9 @@ Get `modbus-tools-<version>-win7-x86.exe` from **[Releases](https://github.com/A
 
 - Modbus TCP, Modbus TCP Security (TLS), Modbus UDP, RTU and ASCII over a COM port, RTU and ASCII over TCP and UDP
 - Several polls at once; 16/32/64-bit integers, float, double and strings with byte and word swap, two-point scaling with units, a register analyzer
-- Write functions 05, 06, 15 and 16, single bits of a holding register; traffic log, live chart, communication statistics, address and unit ID scan, test center
+- Write functions 05, 06, 15 and 16, single bits of a holding register; traffic log, live chart, communication statistics, a register map, search for addresses, unit IDs and values, test center
 - Register snapshots in JSON: compare with the device and restore a selected range with a read-back check
-- CSV and Excel logging, workspaces, printing; English and Russian interface
+- CSV, SQLite and Excel logging, workspaces, printing; English and Russian interface
 
 ## Feedback
 
@@ -47,6 +47,10 @@ Found a bug or missing a feature? Open an **[issue](https://github.com/AnatoliiR
 | **[Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator)** | Modbus slave simulator: test a SCADA or a master without hardware |
 | **[Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge)** | OPC UA server for Modbus, Siemens S7, Omron, Mitsubishi, IEC 104, M-Bus and DLMS devices |
 | **[Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client)** | OPC UA client: browse, monitor, chart and write tags of any OPC UA server |
+| **[Scadora BACnet Explorer](https://github.com/AnatoliiRavkov/scadora-bacnet-explorer)** | BACnet/IP explorer: find controllers, read objects, check command priorities and schedules |
+| **[Scadora Meter Tools](https://github.com/AnatoliiRavkov/scadora-meter-tools)** | Meter reader for M-Bus and DLMS/COSEM, Wireless M-Bus telegram decoder |
+| **[Scadora Alarm Notifier](https://github.com/AnatoliiRavkov/scadora-alarm-notifier)** | Alarm messages from Modbus TCP and OPC UA tags to Telegram, e-mail and webhooks |
+| **[Scadora Suite](https://github.com/AnatoliiRavkov/scadora-suite)** | All seven tools in one archive, started from one window |
 
 All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
@@ -58,4 +62,4 @@ All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
 - **Скачать:** [последняя версия](https://github.com/AnatoliiRavkov/modbus-tools/releases/latest), страница на сайте — [scadora.app/ru/tools/modbus-tools/](https://scadora.app/ru/tools/modbus-tools/).
 - **Ошибки и пожелания:** [Issues](https://github.com/AnatoliiRavkov/modbus-tools/issues), можно на русском.
-- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge), [Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client).
+- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge), [Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client), [все инструменты](https://scadora.app/ru/tools/).
